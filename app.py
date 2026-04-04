@@ -181,7 +181,12 @@ with right_col:
                 ring_data = st.session_state.ring_data
                 
                 # Confidence badge
-                conf = ring_data.get("confidence", "low").upper()
+                conf_data = ring_data.get("confidence", {})
+                if isinstance(conf_data, dict):
+                    conf = str(conf_data.get("overall", "low")).upper()
+                else:
+                    conf = str(conf_data).upper()
+
                 badge_color = "green" if conf == "HIGH" else "orange" if conf == "MEDIUM" else "red"
                 st.markdown(f"**Confidence Level:** <span style='color:{badge_color}; font-weight:bold'>{conf}</span>", unsafe_allow_html=True)
                 
