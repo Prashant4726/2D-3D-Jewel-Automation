@@ -1,0 +1,11 @@
+﻿.env
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+env/
+outputs/attempt_*.py
+outputs/ring.stl
+outputs/ring.step
+outputs/error_report.json
+.vscode/

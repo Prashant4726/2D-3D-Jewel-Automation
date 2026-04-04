@@ -1,0 +1,82 @@
+{
+  "ring_type": "halo",
+  "shank": {
+    "inner_diameter_mm": 17.5,
+    "band_width_mm": 2.3,
+    "thickness_mm": 1.8,
+    "profile": "comfort_fit",
+    "taper_ratio": null,
+    "is_cathedral": false,
+    "cathedral_height_mm": null,
+    "has_milgrain": false,
+    "has_pave_on_shank": false,
+    "pave_coverage_degrees": null
+  },
+  "center_stone": {
+    "present": true,
+    "shape": "round_brilliant",
+    "setting_style": "prong",
+    "long_axis_mm": 7.5,
+    "short_axis_mm": 7.5,
+    "depth_mm": 4.8,
+    "seat_depth_mm": 1.5,
+    "girdle_diameter_mm": 7.5,
+    "table_percentage": 57.0,
+    "pavilion_angle_degrees": 40.75
+  },
+  "prongs": {
+    "present": true,
+    "count": 4,
+    "style": "round_tip",
+    "height_above_girdle_mm": 1.2,
+    "prong_diameter_mm": 0.9,
+    "prong_taper": true,
+    "prong_base_spread_mm": 1.4
+  },
+  "side_stones": {
+    "present": false,
+    "pattern": "none",
+    "stone_shape": null,
+    "stones_per_side": null,
+    "stone_diameter_mm": null,
+    "row_count": null,
+    "start_angle_from_head_degrees": null,
+    "span_degrees": null,
+    "setting_depth_mm": null
+  },
+  "halo": {
+    "present": true,
+    "style": "single",
+    "halo_stone_diameter_mm": 1.3,
+    "halo_stone_count": 16,
+    "halo_offset_from_center_mm": 4.8
+  },
+  "head_basket": {
+    "height_mm": 6.0,
+    "width_mm": 10.5,
+    "has_gallery_rail": true,
+    "gallery_height_mm": 1.8,
+    "has_cutouts": true,
+    "head_shape": "round"
+  },
+  "symmetry": {
+    "axis": "radial",
+    "bilateral_plane": "both",
+    "has_orientation": false
+  },
+  "proportions": {
+    "total_height_mm": 12.5,
+    "head_to_shank_ratio": 0.48,
+    "stone_to_band_ratio": 0.43
+  },
+  "metal": {
+    "estimated_type": "white_gold",
+    "finish": "polished"
+  },
+  "confidence": {
+    "overall": "high",
+    "dimension_reliability": "estimated",
+    "unclear_features": [],
+    "assumed_defaults": []
+  }
+}

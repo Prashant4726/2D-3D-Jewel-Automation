@@ -1,0 +1,105 @@
+{
+  "ring_type": "three_stone",
+  "shank": {
+    "inner_diameter_mm": 18.0,
+    "band_width_mm": 2.5,
+    "thickness_mm": 1.8,
+    "profile": "comfort_fit",
+    "taper_ratio": 0.85,
+    "is_cathedral": false,
+    "cathedral_height_mm": null,
+    "has_milgrain": false,
+    "has_pave_on_shank": false,
+    "pave_coverage_degrees": null
+  },
+  "center_stone": {
+    "present": true,
+    "shape": "round_brilliant",
+    "setting_style": "prong",
+    "long_axis_mm": 8.0,
+    "short_axis_mm": 8.0,
+    "depth_mm": 5.0,
+    "seat_depth_mm": 1.5,
+    "girdle_diameter_mm": 8.0,
+    "table_percentage": 57.0,
+    "pavilion_angle_degrees": 40.75,
+    "facet_definition": "high",
+    "culet_visibility": "not_visible",
+    "crown_top_profile": "faceted_flat_table",
+    "table_edge_definition": "sharp"
+  },
+  "prongs": {
+    "present": true,
+    "count": 6,
+    "style": "claw",
+    "height_above_girdle_mm": 3.5,
+    "prong_diameter_mm": 1.0,
+    "prong_taper": true,
+    "prong_base_spread_mm": 1.8,
+    "inward_tilt_degrees": 10.0,
+    "seat_inset_mm": 0.3,
+    "stone_contact_level": "full"
+  },
+  "side_stones": {
+    "present": true,
+    "pattern": "shared_prong",
+    "stone_shape": "round",
+    "stones_per_side": 1,
+    "stone_diameter_mm": 3.5,
+    "row_count": 1,
+    "start_angle_from_head_degrees": 0.0,
+    "span_degrees": 30.0,
+    "setting_depth_mm": 1.0
+  },
+  "halo": {
+    "present": false,
+    "style": "none",
+    "halo_stone_diameter_mm": null,
+    "halo_stone_count": null,
+    "halo_offset_from_center_mm": null
+  },
+  "head_basket": {
+    "height_mm": 7.0,
+    "width_mm": 9.5,
+    "has_gallery_rail": true,
+    "gallery_height_mm": 2.0,
+    "has_cutouts": true,
+    "head_shape": "round",
+    "under_gallery_style": "open_basket",
+    "under_gallery_depth_mm": 3.5,
+    "shoulder_blend": "smooth",
+    "head_overlap_with_shank_mm": 1.0,
+    "seat_alignment": "centered",
+    "holder_to_shank_joint_type": "seamless_blend",
+    "holder_to_shank_gap_mm": 0.0
+  },
+  "symmetry": {
+    "axis": "bilateral",
+    "bilateral_plane": "both",
+    "has_orientation": false
+  },
+  "proportions": {
+    "total_height_mm": 25.0,
+    "head_to_shank_ratio": 0.39,
+    "stone_to_band_ratio": 3.2
+  },
+  "metal": {
+    "estimated_type": "white_gold",
+    "finish": "polished"
+  },
+  "confidence": {
+    "overall": "medium",
+    "dimension_reliability": "estimated",
+    "unclear_features": [
+      "exact_prong_count_from_sketch_lines",
+      "side_stone_setting_detail",
+      "gallery_rail_exact_profile"
+    ],
+    "assumed_defaults": [
+      "inner_diameter_18mm",
+      "comfort_fit_profile_from_side_view_curvature",
+      "white_gold_from_sketch_shading"
+    ]
+  },
+  "raw_response": "{\n  \"ring_type\": \"three_stone\",\n  \"shank\": {\n    \"inner_diameter_mm\": 18.0,\n    \"band_width_mm\": 2.5,\n    \"thickness_mm\": 1.8,\n    \"profile\": \"comfort_fit\",\n    \"taper_ratio\": 0.85,\n    \"is_cathedral\": false,\n    \"cathedral_height_mm\": null,\n    \"has_milgrain\": false,\n    \"has_pave_on_shank\": false,\n    \"pave_coverage_degrees\": null\n  },\n  \"center_stone\": {\n    \"present\": true,\n    \"shape\": \"round_brilliant\",\n    \"setting_style\": \"prong\",\n    \"long_axis_mm\": 8.0,\n    \"short_axis_mm\": 8.0,\n    \"depth_mm\": 5.0,\n    \"seat_depth_mm\": 1.5,\n    \"girdle_diameter_mm\": 8.0,\n    \"table_percentage\": 57.0,\n    \"pavilion_angle_degrees\": 40.75,\n    \"facet_definition\": \"high\",\n    \"culet_visibility\": \"not_visible\",\n    \"crown_top_profile\": \"faceted_flat_table\",\n    \"table_edge_definition\": \"sharp\"\n  },\n  \"prongs\": {\n    \"present\": true,\n    \"count\": 6,\n    \"style\": \"claw\",\n    \"height_above_girdle_mm\": 3.5,\n    \"prong_diameter_mm\": 1.0,\n    \"prong_taper\": true,\n    \"prong_base_spread_mm\": 1.8,\n    \"inward_tilt_degrees\": 10.0,\n    \"seat_inset_mm\": 0.3,\n    \"stone_contact_level\": \"full\"\n  },\n  \"side_stones\": {\n    \"present\": true,\n    \"pattern\": \"shared_prong\",\n    \"stone_shape\": \"round\",\n    \"stones_per_side\": 1,\n    \"stone_diameter_mm\": 3.5,\n    \"row_count\": 1,\n    \"start_angle_from_head_degrees\": 0.0,\n    \"span_degrees\": 30.0,\n    \"setting_depth_mm\": 1.0\n  },\n  \"halo\": {\n    \"present\": false,\n    \"style\": \"none\",\n    \"halo_stone_diameter_mm\": null,\n    \"halo_stone_count\": null,\n    \"halo_offset_from_center_mm\": null\n  },\n  \"head_basket\": {\n    \"height_mm\": 7.0,\n    \"width_mm\": 9.5,\n    \"has_gallery_rail\": true,\n    \"gallery_height_mm\": 2.0,\n    \"has_cutouts\": true,\n    \"head_shape\": \"round\",\n    \"under_gallery_style\": \"open_basket\",\n    \"under_gallery_depth_mm\": 3.5,\n    \"shoulder_blend\": \"smooth\",\n    \"head_overlap_with_shank_mm\": 1.0,\n    \"seat_alignment\": \"centered\",\n    \"holder_to_shank_joint_type\": \"seamless_blend\",\n    \"holder_to_shank_gap_mm\": 0.0\n  },\n  \"symmetry\": {\n    \"axis\": \"bilateral\",\n    \"bilateral_plane\": \"both\",\n    \"has_orientation\": false\n  },\n  \"proportions\": {\n    \"total_height_mm\": 25.0,\n    \"head_to_shank_ratio\": 0.39,\n    \"stone_to_band_ratio\": 3.2\n  },\n  \"metal\": {\n    \"estimated_type\": \"white_gold\",\n    \"finish\": \"polished\"\n  },\n  \"confidence\": {\n    \"overall\": \"medium\",\n    \"dimension_reliability\": \"estimated\",\n    \"unclear_features\": [\"exact_prong_count_from_sketch_lines\", \"side_stone_setting_detail\", \"gallery_rail_exact_profile\"],\n    \"assumed_defaults\": [\"inner_diameter_18mm\", \"comfort_fit_profile_from_side_view_curvature\", \"white_gold_from_sketch_shading\"]\n  }\n}"
+}
