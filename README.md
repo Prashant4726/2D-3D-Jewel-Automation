@@ -1,6 +1,6 @@
 # Jewellry 3D Ring Generator
 
-Pipeline to convert 3 orthographic ring photos into 3D CAD models (STL/STEP) using Anthropic Claude and CadQuery.
+Pipeline to convert orthographic ring photos into 3D CAD models (STL/STEP) using Anthropic Claude and CadQuery.
 
 ## Quick Start
 
